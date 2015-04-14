@@ -15,11 +15,9 @@
 
 ### Other
 
-1. [[CPPN-NEAT-(Unshackling Evolution)]] 
+1. [[Random SoftBots]]
 
-2. [[Random SoftBots]]
-
-3. [[Random Generative Encoding]]
+2. [[Random Generative Encoding]]
 
 
 
