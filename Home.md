@@ -1,4 +1,4 @@
-# Soft-Robots-Evolution wiki!
+# Evolution of Soft-Robots by Novelty Search!
 
 ## Problem Description
 
