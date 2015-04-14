@@ -17,8 +17,6 @@ The simulator which is used is VoxCad which uses Voxelyze physics engine created
 
 [[Simple Genetic Algorithm]]
 
-[[CPPN-NEAT-(Unshackling Evolution)]]
-
 [[CPPN-NEAT]]
 
 ## Random
